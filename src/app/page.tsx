@@ -15,11 +15,11 @@ export default function Home() {
           {/* Right Half - Interactive Widgets */}
           <div className="flex flex-col gap-6 h-full">
             <AboutWidget />
-            <div className="h-[4px] bg-gradient-to-r from-transparent via-[#282828] to-transparent rounded-full shadow-[0px_4px_4px_0px_#00000054]" />
+            {/* <div className="h-[4px] bg-gradient-to-r from-transparent via-[#282828] to-transparent rounded-full shadow-[0px_4px_4px_0px_#00000054]" /> */}
             <GalleryWidget />
-            <div className="h-[4px] bg-gradient-to-r from-transparent via-[#282828] to-transparent rounded-full shadow-[0px_4px_4px_0px_#00000054]" />
+            
           </div>
-        </div>
+        </div><div className="h-[4px] bg-gradient-to-r from-transparent via-[#282828] to-transparent rounded-full shadow-[0px_4px_4px_0px_#00000054]" />
       </div>
     </div>
   );
